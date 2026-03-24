@@ -1,0 +1,17 @@
+/*
+Theme Name: Aquila
+Theme URI: https://example.com/aquila
+Author: Salman Khalid
+Author URI: https://example.com/salman-khalid
+Description: A modern and elegant WordPress theme designed for bloggers and content creators.   
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: aquila
+*/
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
